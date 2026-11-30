@@ -2,7 +2,7 @@
 kotlin = "2.4.21"
 node = "7.1.0"
 dokka = "2.3.0"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 kotlinter = "5.7.0"
 jacoco = "0.8.14"
 jacoco-testkit = "1.0.12"
