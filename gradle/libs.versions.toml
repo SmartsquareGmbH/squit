@@ -1,15 +1,15 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 node = "7.1.0"
-dokka = "2.3.0"
-detekt = "2.0.0-alpha.6"
-kotlinter = "5.7.0"
+dokka = "2.3.1"
+detekt = "2.0.0-alpha.8"
+kotlinter = "5.7.1"
 jacoco = "0.8.14"
 jacoco-testkit = "1.0.12"
 publish-plugin = "2.2.1"
 gradle = "9.4.1"
 
-jaxen = "2.0.6"
+jaxen = "2.1.0"
 dom4j = "2.2.0"
 pull-parser = "2.1.10"
 gson = "2.15.0"
@@ -24,7 +24,7 @@ alphanumeric-comparator = "2.0.0"
 junit = "6.1.3"
 kluent = "1.73"
 h2 = "2.5.252"
-mockk = "1.14.12"
+mockk = "1.14.13"
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
